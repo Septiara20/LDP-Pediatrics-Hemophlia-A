@@ -1,4 +1,4 @@
-# =============================================================================
+# ====================================================================================================
 # Low-dose prophylaxis (LDP) vs on-demand (OD) treatment for children with
 # severe haemophilia A in Indonesia: Markov cost-utility model
 #
@@ -12,16 +12,10 @@
 # Output: results/ folder (results.txt, psa_draws.csv, dsa.csv, figures)
 #
 # Run   : Rscript ldp_od_markov.R      (requires the ggplot2 package)
-# =============================================================================
+# 
+# Septiara Putri (2026), Center for Health Economics and Policy Studies (CHEPS) Universitas Indonesia.
+# =====================================================================================================
 
-suppressPackageStartupMessages(library(ggplot2))
-if (!l10n_info()$`UTF-8`) invisible(suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8")))  # needed for the × and → symbols in labels
-
-args <- commandArgs(trailingOnly = FALSE)
-script_dir <- dirname(normalizePath(sub("--file=", "", args[grep("--file=", args)])))
-if (length(script_dir) == 0 || is.na(script_dir)) script_dir <- getwd()
-out_dir <- file.path(script_dir, "results")
-dir.create(out_dir, showWarnings = FALSE)
 
 # ---------------------------------------------------------------------------
 # 1. Parameters
