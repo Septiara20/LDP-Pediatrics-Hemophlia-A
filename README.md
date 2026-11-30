@@ -9,7 +9,7 @@ Conceptual model is published in:
 
 The model compares low-dose prophylaxis (LDP) with on-demand (OD) treatment for children with severe hemophilia A in Indonesia, from a societal perspective, over a lifetime horizon.
 
-![Model structure] model_structure.png
+![Model structure](model_structure.png)
 
 ## Model at a glance
 
@@ -28,11 +28,11 @@ The model compares low-dose prophylaxis (LDP) with on-demand (OD) treatment for 
 | File | Description |
 |---|---|
 | `ldp_od_markov.R` | The model, one-way sensitivity analysis, probabilistic sensitivity analysis (PSA) and Figures 2–4 |
-| `figure1_model_structure.R` | Figure 1 (model diagram) |
+| `model_structure.png` | Figure 1 (model diagram) |
 | `parameters.csv` | All input parameters: values, distributions and sensitivity ranges (Table 1 of the paper) |
-| `results/results.txt` | Main results: costs, QALYs and ICER by hospital class, PSA summary, transition-matrix check, top DSA parameters |
-| `results/dsa.csv` | One-way sensitivity analysis results |
-| `results/psa_draws.csv` | The 1,000 PSA iterations, including the sampled base-state transitions and the validity check of every transition matrix |
+| `results.txt` | Main results: costs, QALYs and ICER by hospital class, PSA summary, transition-matrix check, top DSA parameters |
+| `dsa.csv` | One-way sensitivity analysis results |
+| `psa_draws.csv` | The 1,000 PSA iterations, including the sampled base-state transitions and the validity check of every transition matrix |
 
 ## How to run
 
