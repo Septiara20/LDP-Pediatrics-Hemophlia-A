@@ -49,7 +49,7 @@ Rscript ldp_od_markov.R
 Rscript figure1_model_structure.R
 ```
 
-Results and figures are written to the `results` folder. The random seed (20261105) is fixed, so the results are reproduced exactly.
+The random seed (20261105) is fixed, so the results are reproduced exactly.
 
 ## Citation
 
