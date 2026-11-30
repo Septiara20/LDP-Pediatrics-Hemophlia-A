@@ -42,10 +42,10 @@ tpBStoDeath_50,0.00948883724346095,beta,24.75329023167,2583.9214711284,0.0057692
 tpBStoDeath_60,0.0237769260134018,beta,24.3817999236515,1001.05773376161,0.0144563710161483,0.0330974810106552,1,1,"background mortality (annual), cycles 51-60 (age 62-71)"
 tpBStoDeath_70,0.057695950147921,beta,23.4999052961541,383.80607087557,0.0350791376899359,0.080312762605906,1,1,"background mortality (annual), cycles 61-70 (age 72-81)"
 tpBStoDeath_80,0.225858819978249,beta,19.1276706805655,65.5609444570128,0.137322162546775,0.314395477409723,1,1,"background mortality (annual), cycles 71-80 (age 82-92)"
-tpBStoJB,0.2093,beta,19.5582,73.8875716196846,0.1272544,0.2913456,1,1,transition probability from base state to further joint bleeding
-tpBStoJB_od,0.3829,beta,15.0446,24.246598746409,0.2328032,0.5329968,1,1,transition probability from base state to further joint bleeding
-tpBStoTJ,0.1916,beta,20.0184,84.4617670146138,0.1164928,0.2667072,1,1,transition probability from base state to target joint
-tpBStoTJ_od,0.3385,beta,16.199,31.6562437223043,0.205808,0.471192,1,1,transition probability from base state to target joint
+tpBStoJB,0.2093,dirichlet,19.5582,73.8875716196846,0.1272544,0.2913456,1,1,transition probability from base state to further joint bleeding (sampled jointly with the other base-state transitions from a Dirichlet distribution; a and b are the beta parameters used to set the Dirichlet concentration)
+tpBStoJB_od,0.3829,dirichlet,15.0446,24.246598746409,0.2328032,0.5329968,1,1,transition probability from base state to further joint bleeding (sampled jointly with the other base-state transitions from a Dirichlet distribution; a and b are the beta parameters used to set the Dirichlet concentration)
+tpBStoTJ,0.1916,dirichlet,20.0184,84.4617670146138,0.1164928,0.2667072,1,1,transition probability from base state to target joint (sampled jointly with the other base-state transitions from a Dirichlet distribution; a and b are the beta parameters used to set the Dirichlet concentration)
+tpBStoTJ_od,0.3385,dirichlet,16.199,31.6562437223043,0.205808,0.471192,1,1,transition probability from base state to target joint (sampled jointly with the other base-state transitions from a Dirichlet distribution; a and b are the beta parameters used to set the Dirichlet concentration)
 tpJBtoTJ,0.259,beta,18.266,52.2590965250965,0.157472,0.360528,1,1,transition probability from further joint bleeding to target joint
 tpJBtoTJ_od,0.534,beta,11.116,9.70047940074906,0.324672,0.743328,1,1,transition probability from further joint bleeding to target joint
 u_BS,0.89,beta,964.550443213296,119.214099722992,0.87138,0.90862,1,1,quality of life in base state
