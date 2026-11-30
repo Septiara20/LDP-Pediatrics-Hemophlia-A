@@ -1,4 +1,4 @@
-# Low-dose prophylaxis versus on-demand treatment for severe hemophilia A in Indonesia
+# Cost-effectiveness of low-dose prophylaxis versus on-demand treatment for severe hemophilia A in Indonesia
 
 R code for the cost-utility analysis in:
 
