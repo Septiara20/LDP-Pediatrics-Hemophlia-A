@@ -1,0 +1,55 @@
+name,value,dist,a,b,lower,upper,in_psa,in_dsa,description
+SMR_LDP,1.4,fixed,,,1.12,1.68,0,1,"standardised mortality ratio in JB and TJ states, LDP arm"
+SMR_OD,2.1,fixed,,,1.68,2.52,0,1,"standardised mortality ratio in JB and TJ states, OD arm"
+age_caregiver_end,18.0,fixed,,,18,18,0,0,caregiver productivity losses apply below this age; patient losses from this age
+age_retirement,65.0,fixed,,,60,70,0,1,patient productivity losses stop at this age
+age_start,12.0,fixed,,,12,12,0,0,age of the cohort at model entry (years)
+d_cost,0.03,fixed,,,,,0,0,discount rate for cost
+d_outcome,0.03,fixed,,,,,0,0,discount rate for outcome
+dc_LDP,156520000.0,gamma,25,6260800,95164160,217875840,1,1,drug cost for LDP
+dc_OD,109564000.0,gamma,25,4382560,66614912,152513088,1,1,drug cost for OD
+dmc_BS_LDP,43761528.0,gamma,25,1750461.12,26607009.024,60916046.976,1,1,direct medical costs for LDP in base state
+dmc_BS_OD,35009222.4,gamma,25,1400368.896,21285607.2192,48732837.5808,1,1,direct medical costs for OD in base state
+dmc_JB_LDP,43761528.0,gamma,25,1750461.12,26607009.024,60916046.976,1,1,direct medical costs for LDP in further joint bleeding state
+dmc_JB_OD,35009222.4,gamma,25,1400368.896,21285607.2192,48732837.5808,1,1,direct medical costs for OD in further joint bleeding state
+dmc_TJ_LDP,65642292.0,gamma,25,2625691.68,39910513.536,91374070.464,1,1,direct medical costs for LDP in target joint bleeding state
+dmc_TJ_OD,61266139.2,gamma,25,2450645.568,37249812.6336,85282465.7664,1,1,direct medical costs for OD in target joint bleeding state
+dmc_inpatient,146767900.0,gamma,25,5870716,89234883.2,204300916.8,1,1,direct medical costs for OD inpatient
+dnmc_BS_LDP,3956712.0,gamma,25,158268.48,2405680.896,5507743.104,1,1,direct non-medical costs for LDP in base state
+dnmc_BS_OD,1978356.0,gamma,25,79134.24,1202840.448,2753871.552,1,1,direct non-medical costs for OD in base state
+dnmc_JB_LDP,3956712.0,gamma,25,158268.48,2405680.896,5507743.104,1,1,direct non-medical costs for LDP in further joint bleeding state
+dnmc_JB_OD,1978356.0,gamma,25,79134.24,1202840.448,2753871.552,1,1,direct non-medical costs for OD in further joint bleeding state
+dnmc_TJ_LDP,3956712.0,gamma,25,158268.48,2405680.896,5507743.104,1,1,direct non-medical costs for LDP in target joint bleeding state
+dnmc_TJ_OD,1978356.0,gamma,25,79134.24,1202840.448,2753871.552,1,1,direct non-medical costs for OD in target joint bleeding state
+icA_BS_LDP,9213420.0,gamma,25,368536.8,5601759.36,12825080.64,1,1,indirect medical costs for LDP in base state
+icA_BS_OD,18426840.0,gamma,25,737073.6,11203518.72,25650161.28,1,1,indirect medical costs for OD in base state
+icA_JB_LDP,9213420.0,gamma,25,368536.8,5601759.36,12825080.64,1,1,indirect medical costs for LDP in further joint bleeding state
+icA_JB_OD,18426840.0,gamma,25,737073.6,11203518.72,25650161.28,1,1,indirect medical costs for OD in further joint bleeding state
+icA_TJ_LDP,9213420.0,gamma,25,368536.8,5601759.36,12825080.64,1,1,indirect medical costs for LDP in further in target joint bleeding state
+icA_TJ_OD,18426840.0,gamma,25,737073.6,11203518.72,25650161.28,1,1,indirect medical costs for OD in target joint bleeding state
+ic_BS_LDP,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for LDP in base state
+ic_BS_OD,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for OD in base state
+ic_JB_LDP,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for LDP in further joint bleeding state
+ic_JB_OD,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for OD in further joint bleeding state
+ic_TJ_LDP,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for LDP in target joint bleeding state
+ic_TJ_OD,5758387.5,gamma,25,230335.5,3501099.6,8015675.4,1,1,indirect medical costs for OD in target joint bleeding state
+inpatient_ratio_LDP,0.333333333333333,fixed,,,0.2,0.5,0,1,annual inpatient rate in LDP relative to OD (applied to 40%/50% OD rates)
+tpBStoDeath_10,0.000602074250441564,beta,24.9843460694885,41472.1334116902,0.000366061144268471,0.000838087356614658,1,1,"background mortality (annual), cycles 1-10 (age 12-21)"
+tpBStoDeath_20,0.00105454116997483,beta,24.9725819295807,23656.0202902374,0.000641161031344698,0.00146792130860497,1,1,"background mortality (annual), cycles 11-20 (age 22-31)"
+tpBStoDeath_30,0.00159161602566582,beta,24.9586179833327,15656.3474136594,0.000967702543604819,0.00221552950772682,1,1,"background mortality (annual), cycles 21-30 (age 32-41)"
+tpBStoDeath_40,0.00374678357362712,beta,24.9025836270857,6621.48708306467,0.00227804441276529,0.00521552273448895,1,1,"background mortality (annual), cycles 31-40 (age 42-51)"
+tpBStoDeath_50,0.00948883724346095,beta,24.75329023167,2583.9214711284,0.00576921304402426,0.0132084614428976,1,1,"background mortality (annual), cycles 41-50 (age 52-61)"
+tpBStoDeath_60,0.0237769260134018,beta,24.3817999236515,1001.05773376161,0.0144563710161483,0.0330974810106552,1,1,"background mortality (annual), cycles 51-60 (age 62-71)"
+tpBStoDeath_70,0.057695950147921,beta,23.4999052961541,383.80607087557,0.0350791376899359,0.080312762605906,1,1,"background mortality (annual), cycles 61-70 (age 72-81)"
+tpBStoDeath_80,0.225858819978249,beta,19.1276706805655,65.5609444570128,0.137322162546775,0.314395477409723,1,1,"background mortality (annual), cycles 71-80 (age 82-92)"
+tpBStoJB,0.2093,beta,19.5582,73.8875716196846,0.1272544,0.2913456,1,1,transition probability from base state to further joint bleeding
+tpBStoJB_od,0.3829,beta,15.0446,24.246598746409,0.2328032,0.5329968,1,1,transition probability from base state to further joint bleeding
+tpBStoTJ,0.1916,beta,20.0184,84.4617670146138,0.1164928,0.2667072,1,1,transition probability from base state to target joint
+tpBStoTJ_od,0.3385,beta,16.199,31.6562437223043,0.205808,0.471192,1,1,transition probability from base state to target joint
+tpJBtoTJ,0.259,beta,18.266,52.2590965250965,0.157472,0.360528,1,1,transition probability from further joint bleeding to target joint
+tpJBtoTJ_od,0.534,beta,11.116,9.70047940074906,0.324672,0.743328,1,1,transition probability from further joint bleeding to target joint
+u_BS,0.89,beta,964.550443213296,119.214099722992,0.87138,0.90862,1,1,quality of life in base state
+u_JB,0.73,beta,218.818034667969,80.9326977539063,0.679824,0.780176,1,1,quality of life in further joint bleeding state
+u_TJ,0.55,beta,90.8115130607533,74.3003288678891,0.474344,0.625656,1,1,quality of life in target joint state
+inpatient_class1,165764900,fixed,,,,,0,0,"annual inpatient cost, Class 1 hospital tariff"
+inpatient_class3,127770800,fixed,,,,,0,0,"annual inpatient cost, Class 3 hospital tariff"
