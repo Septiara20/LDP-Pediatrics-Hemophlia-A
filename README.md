@@ -9,7 +9,7 @@ Conceptual model is published in:
 
 The model compares low-dose prophylaxis (LDP) with on-demand (OD) treatment for children with severe hemophilia A in Indonesia, from a societal perspective, over a lifetime horizon.
 
-![Model structure](results/Figure1_model_structure.png)
+![Model structure](main/model_structure.png)
 
 ## Model at a glance
 
